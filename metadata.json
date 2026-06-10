@@ -1,0 +1,6 @@
+{
+  "name": "Asset",
+  "description": "Complete Credit & Ledger Management Mobile App inspired by modern digital khata templates",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
